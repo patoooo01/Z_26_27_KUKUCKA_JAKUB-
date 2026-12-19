@@ -2,7 +2,7 @@
 
 Predikcia hodinového dopytu po zdieľaných bicykloch na základe dennej doby, dňa v týždni, sezóny a poveternostných podmienok s použitím stromových regresných modelov (**Random Forest / Bagged Trees** a **Gradient Boosting / LSBoost**) a **chronologického rozdelenia dát (80 % / 20 %)**.
 
-> **Poznámka k odovzdaniu:** Pred zverejnením repozitára doplňte svoje meno do súboru `LICENSE` (prípadne do spodnej časti tohto súboru) a presnú verziu MATLABu získanú príkazom `ver`.
+
 
 ---
 
